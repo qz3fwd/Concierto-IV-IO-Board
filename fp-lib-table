@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "Concierto IO Board Library") (type "KiCad") (uri "${KIPRJMOD}/Concierto IO Board Library.pretty") (options "") (descr ""))
+)
