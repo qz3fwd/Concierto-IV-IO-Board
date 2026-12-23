@@ -1,0 +1,332 @@
+(footprint "Kycon-KMDGX6SBS"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "KMDGX-6S-BS-4")
+	(tags "Connector")
+	(property "Reference" "J**"
+		(at 1.3 6.5 0)
+		(layer "F.SilkS")
+		(uuid "2b79d079-8faa-4b89-a6ac-d447cc91afad")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Value" "KMDGX6SBS"
+		(at 1.3 -2.05 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "332aa820-246e-4f63-90ea-bd5835e0e82a")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "273128de-6a46-4980-b186-8685a1c08545")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a89d38f4-6b66-4756-bdc3-6640b62905f3")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -5.7 -8.5)
+		(end 8.3 -8.5)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7d3b1aaf-a692-4e35-a062-d90a98dc2764")
+	)
+	(fp_line
+		(start -5.7 -5.275)
+		(end -5.7 -8.5)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "90f8c58d-c20a-49fe-86c2-fa7e25a51596")
+	)
+	(fp_line
+		(start -5.7 -0.438)
+		(end -5.7 4.4)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ce5c8ed6-ce0d-4bca-98a1-4d572a73e308")
+	)
+	(fp_line
+		(start -5.7 4.4)
+		(end 8.3 4.4)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "23693e03-fa1e-4a92-beb6-84c2edebc533")
+	)
+	(fp_line
+		(start 0 4.9)
+		(end 0 4.9)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d50607f0-9dc6-44f5-a6c1-4dd937edb0aa")
+	)
+	(fp_line
+		(start 0 5)
+		(end 0 5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6cf082b6-5e8a-43f8-835e-67ff036362dd")
+	)
+	(fp_line
+		(start 8.3 -8.5)
+		(end 8.3 -4.953)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "839f0928-9b41-43ef-a144-fa7ba915781f")
+	)
+	(fp_line
+		(start 8.3 4.4)
+		(end 8.3 -0.438)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ae137e57-8308-4de2-92b6-41f192eaf344")
+	)
+	(fp_arc
+		(start 0 4.9)
+		(mid 0.05 4.95)
+		(end 0 5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "98387b41-2d4c-4b25-819f-7474bfae66d8")
+	)
+	(fp_arc
+		(start 0 5)
+		(mid -0.05 4.95)
+		(end 0 4.9)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b3f9109c-dafb-46f9-beb7-7c1f9b18fc3c")
+	)
+	(fp_line
+		(start -8.175 -9.5)
+		(end 10.775 -9.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "af4b0ae9-c085-4902-9dc7-c46bb5ab6a89")
+	)
+	(fp_line
+		(start -8.175 5.4)
+		(end -8.175 -9.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "6c054549-7cb8-4293-8cfe-71ee2b4f7b1d")
+	)
+	(fp_line
+		(start 10.775 -9.5)
+		(end 10.775 5.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "52ac62e2-6c8a-4e49-8447-33e1e82f0d1b")
+	)
+	(fp_line
+		(start 10.775 5.4)
+		(end -8.175 5.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "ecdb84ee-1ca0-4a56-a019-d2178a550cc9")
+	)
+	(fp_line
+		(start -5.7 -8.5)
+		(end 8.3 -8.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "80c449e3-364e-4998-863f-9649f596e374")
+	)
+	(fp_line
+		(start -5.7 4.4)
+		(end -5.7 -8.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f9df9c20-24b2-4242-8e07-64bd96850456")
+	)
+	(fp_line
+		(start 8.3 -8.5)
+		(end 8.3 4.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d5f97a08-e1b2-4d09-8d55-16bc3aa4c5a7")
+	)
+	(fp_line
+		(start 8.3 4.4)
+		(end -5.7 4.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d899439a-4f3d-4952-aaba-7f617c67f13f")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 1.3 -2.05 0)
+		(layer "F.Fab")
+		(uuid "bc66c993-0562-45e0-82e9-b837b9335c4b")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at 0 0)
+		(size 1.65 1.65)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "02fc1e2b-2e83-4539-8fce-8095f9afdf92")
+	)
+	(pad "2" thru_hole circle
+		(at 2.6 0)
+		(size 1.65 1.65)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "ec9dc1de-20eb-4ede-84cd-bd28f5371e56")
+	)
+	(pad "3" thru_hole circle
+		(at -2.1 0)
+		(size 1.65 1.65)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "98858a59-586f-4c56-a452-7a8f579a440e")
+	)
+	(pad "5" thru_hole circle
+		(at 4.7 0)
+		(size 1.65 1.65)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "e0fddf0d-a713-49d4-b226-759a1084c661")
+	)
+	(pad "6" thru_hole circle
+		(at -2.1 2.5)
+		(size 1.65 1.65)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "14064b13-0fb4-495c-ac96-abe0105f1bab")
+	)
+	(pad "8" thru_hole circle
+		(at 4.7 2.5)
+		(size 1.65 1.65)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "78b81bfc-7589-4f9f-b1bf-feb0692f12b3")
+	)
+	(pad "MH1" thru_hole circle
+		(at 1.3 -3.8)
+		(size 3.45 3.45)
+		(drill 2.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "ac01a5ea-36e5-4ad9-adb6-edf6d7f8f059")
+	)
+	(pad "MH2" thru_hole circle
+		(at 8.05 -3)
+		(size 3.45 3.45)
+		(drill 2.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "4627a3c5-91e3-4ab4-9293-fe6534a6de12")
+	)
+	(pad "MH3" thru_hole circle
+		(at -5.45 -3)
+		(size 3.45 3.45)
+		(drill 2.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "da389d4e-e22d-4170-b268-ac7ea33f6235")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/Concierto IO Board Library.pretty/Kycon-KMDGX-6S-BS.stp"
+		(offset
+			(xyz 1.3 8.5 0.18)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 90 -180 -0)
+		)
+	)
+)
